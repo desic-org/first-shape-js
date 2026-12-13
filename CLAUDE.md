@@ -2,10 +2,6 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-## Source control
-
-Do **not** perform any commits, pushes, or other write operations to source control (git) for this repository. Make changes to files in the working tree only — all changes are manually reviewed and committed by the maintainer.
-
 ## Overview
 
 "First Shape" is a static, dependency-free browser app implementing board games (Tic Tac Toe variants) whose AIs are powered entirely by pre-trained TensorFlow.js neural networks. There is no build step, no package manager, and no test suite — it is plain HTML + vanilla JS served as static files. TensorFlow.js is loaded from a CDN in `index.html`. Hosted via GitHub Pages.
