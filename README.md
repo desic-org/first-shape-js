@@ -1,7 +1,7 @@
 # First Shape (Javascript)
 This is a fairly simple project that includes two common games with AI's powered entirely by neural networks. Only basic html and javascript knowledge is required to understand the code.
 
-This code is currently hosted using GitHub Pages, so try it out [here](https://geo-desic.github.io/first-shape-js).
+This code is currently hosted using GitHub Pages, so try it out [here](https://desic.org).
 
 ## Installation
 Make the contents of this repository available to any web server capable of serving static files and make sure the default page is set to index.html.
@@ -38,7 +38,7 @@ The game ending shapes for the examples above are mostly horizontal, vertical, a
   - [fs-3x3-l-m](models/fs-3x3-l-m) - Misere Tic Tac Toe
   - [fs-4x4-ls](models/fs-4x4-ls) - 4x4 Tic Tac Toe With Squares
   - [fs-4x4-ls-m](models/fs-4x4-ls-m) - Misere 4x4 Tic Tac Toe With Squares
-- [public-data/first-shape](https://github.com/geo-desic/public-data/tree/main/first-shape) has subdirectories containing compressed versions of the keras models and the data used to train them
+- [public-data/first-shape](https://github.com/desic-org/public-data/tree/main/first-shape) has subdirectories containing compressed versions of the keras models and the data used to train them
 
 ## AI Information
 Neural network models were created for both standard and misere versions of:
@@ -113,7 +113,7 @@ Once the necessary data was generated, the models were trained using a slightly 
 #### AI Strength
 The AI for 3x3 Tic Tac Toe (both standard and misere) is believed to be perfect (#). The AI for 4x4 Tic Tac Toe With Squares is strong but not perfect. Given the large size of the dataset, the model training process took a while especially on the older hardware used. A future goal is to tweak the model a bit, without significantly increasing the resultant file size, and retrain on upgraded hardware hopefully making it perfect as well.
 
-(#) This relies upon the assumption that the datasets (e.g. [fs-3x3-l/data.zip](https://github.com/geo-desic/public-data/blob/main/first-shape/fs-3x3-l/data.zip)) used to train the models were both entirely accurate and comprehensive (i.e. include all unique board states). This is believed to be true, however it should not be difficult to independently verify.
+(#) This relies upon the assumption that the datasets (e.g. [fs-3x3-l/data.zip](https://github.com/desic-org/public-data/blob/main/first-shape/fs-3x3-l/data.zip)) used to train the models were both entirely accurate and comprehensive (i.e. include all unique board states). This is believed to be true, however it should not be difficult to independently verify.
 
 Statistics were gathered during the model training process shown below. With respect to proving perfect play, the most important of these is maximum absolute error. This is the largest absolute difference between an actual and predicted score spanning the entire dataset. If e is the maximum absolute error, then all predictions are contained in an interval (potentially multiple) of the form [N - e, N + e] where N is an integer (all actual scores are integers). As long as e is small enough, less than 0.5, all of these intervals are disjoint and each prediction is contained in exactly one interval. In that case, the actual score can be determined from the prediction simply by rounding to the nearest integer. This makes the model a perfect predictor and the AI will play perfectly. The maximum absolute error for the 3x3 Tic Tac Toe models (both standard and misers) are below this threshold.
 
@@ -131,5 +131,5 @@ fs-3x3-ls-m | 4.0220 | 0.0840 | 0.0359
 - While common brute force approaches to game AI such as the [minimax](https://en.wikipedia.org/wiki/Minimax) algorithm are extremely resource (CPU) intensive during game play and require highly optimized code, this approach does not
   - One way to think about it is most of that complex analysis was performed prior to game play and trained into the models
 - A model can accurately make predictions while its size may be significantly smaller than the actual data used to train it
-  - Example: [fs-4x4-ls/data.zip](https://github.com/geo-desic/public-data/blob/main/first-shape/fs-4x4-ls/data.zip) is roughly 75MB (422MB uncompressed) but its tensorflowjs model [fs-4x4-ls](models/fs-4x4-ls) is less than 4MB (and it's highly likely this could be reduced further)
+  - Example: [fs-4x4-ls/data.zip](https://github.com/desic-org/public-data/blob/main/first-shape/fs-4x4-ls/data.zip) is roughly 75MB (422MB uncompressed) but its tensorflowjs model [fs-4x4-ls](models/fs-4x4-ls) is less than 4MB (and it's highly likely this could be reduced further)
 

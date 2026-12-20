@@ -46,4 +46,4 @@ Two layers, loaded in order by `index.html`:
 
 ## Models
 
-`models/<name>/` each contain a TensorFlow.js **graph** model (`model.json` + `group1-shard*.bin`). Naming: `fs-<board>-<shapes>[-m]`, e.g. `fs-3x3-l` (3x3, lines), `fs-4x4-ls` (4x4, lines + squares), trailing `-m` = misere. The Keras source models and training datasets are not in this repo — they live in the separate `geo-desic/public-data` repo under `first-shape/`.
+`models/<name>/` each contain a TensorFlow.js **graph** model (`model.json` + `group1-shard*.bin`). Naming: `fs-<board>-<shapes>[-m]`, e.g. `fs-3x3-l` (3x3, lines), `fs-4x4-ls` (4x4, lines + squares), trailing `-m` = misere. The Keras source models and training datasets are not in this repo — they live in the separate `desic-org/public-data` repo under `first-shape/`.
